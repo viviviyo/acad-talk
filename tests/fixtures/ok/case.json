@@ -1,0 +1,8 @@
+{
+  "case_id": "ppt-ok",
+  "output_contract": ["deck", "slides", "evidence", "preview", "validation", "sources", "changes", "uncertainty"],
+  "paper": "paper.md",
+  "slides": 9,
+  "audience": "组会（导师 + 同门 8 人）",
+  "minutes": 12
+}

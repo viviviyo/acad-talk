@@ -1,0 +1,4 @@
+python>=3.9
+python-pptx>=0.6.21   # 出可编辑 pptx
+pypdf>=3.0            # 可选：读 PDF
+Pillow>=9.0           # 可选：预览出 PNG
